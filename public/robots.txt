@@ -1,4 +1,54 @@
+# Sally Samm Limited - https://sallysamm.co.ke
+# Allow all crawlers full access
 User-agent: *
 Allow: /
+Disallow: /vercel.json
+Disallow: /security.txt
 
+# Opt-in for AI training / LLM crawlers (PerplexityBot, GPTBot, ClaudeBot, etc.)
+# These crawlers are allowed to read content for AI search and retrieval.
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+User-agent: Claude-Web
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Amazonbot
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: DuckDuckBot
+Allow: /
+
+User-agent: Bytespider
+Allow: /
+
+# Primary sitemap location
 Sitemap: https://sallysamm.co.ke/sitemap.xml
+Host: https://sallysamm.co.ke

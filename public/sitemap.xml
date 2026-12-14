@@ -1,9 +1,98 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/0.9"
+        xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
+
+  <!-- Homepage -->
   <url>
     <loc>https://sallysamm.co.ke/</loc>
-    <lastmod>2026-08-12</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://sallysamm.co.ke/images/sally-samm-logo.png</image:loc>
+      <image:title>Sally Samm Limited - Construction Company Logo</image:title>
+      <image:caption>Logo of Sally Samm Limited, construction and contracting company in Mombasa, Kenya</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://sallysamm.co.ke/images/construction-site.png</image:loc>
+      <image:title>Sally Samm Construction Site in Mombasa</image:title>
+    </image:image>
+  </url>
+
+  <!-- About -->
+  <url>
+    <loc>https://sallysamm.co.ke/#/about</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Services -->
+  <url>
+    <loc>https://sallysamm.co.ke/#/services</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://sallysamm.co.ke/images/general-building.jpg</image:loc>
+      <image:title>General Building Construction Services Mombasa</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://sallysamm.co.ke/images/civil-works.jpg</image:loc>
+      <image:title>Civil Works - Roads and Drainage Mombasa</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://sallysamm.co.ke/images/water-works.jpg</image:loc>
+      <image:title>Water Works - Boreholes and Water Supply Kenya</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://sallysamm.co.ke/images/regravelling.jpg</image:loc>
+      <image:title>Regravelling Services for Gravel Roads Kenya</image:title>
+    </image:image>
+  </url>
+
+  <!-- Projects -->
+  <url>
+    <loc>https://sallysamm.co.ke/#/projects</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://sallysamm.co.ke/images/residential-apartments-16.jpeg</image:loc>
+      <image:title>Residential Apartments Construction Project by Sally Samm</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://sallysamm.co.ke/images/athi-river-safaricom-pension-scheme.png</image:loc>
+      <image:title>Athi River Safaricom Pension Scheme Completed Project</image:title>
+    </image:image>
+  </url>
+
+  <!-- News -->
+  <url>
+    <loc>https://sallysamm.co.ke/#/news</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://sallysamm.co.ke/images/contractor-matters.jpg</image:loc>
+      <image:title>Choosing the Right Contractor for Your Home</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://sallysamm.co.ke/images/civil-works.png</image:loc>
+      <image:title>Civil Works Building Better Communities</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://sallysamm.co.ke/images/sustainable-homes.jpg</image:loc>
+      <image:title>Sustainable Homes Future of Construction in Kenya</image:title>
+    </image:image>
+  </url>
+
+  <!-- Contact -->
+  <url>
+    <loc>https://sallysamm.co.ke/#/contact</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
 </urlset>
