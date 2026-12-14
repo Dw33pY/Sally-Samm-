@@ -2,7 +2,7 @@
 <browserconfig>
   <msapplication>
     <tile>
-      <square150x150logo src="/images/sally-samm-logo.png"/>
+      <square150x150logo src="/public/images/sally-samm-logo.png"/>
       <TileColor>#F70501</TileColor>
     </tile>
   </msapplication>
